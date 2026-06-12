@@ -1,6 +1,6 @@
 # 🧩 Block Blast Arcade
 
-> C# ve Windows Forms ile geliştirilmiş, klasik Block Blast mekaniğini masaüstüne taşıyan bulmaca oyunu.
+> A puzzle game built with C# and Windows Forms, bringing the classic Block Blast mechanic to desktop.
 
 [![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
@@ -9,104 +9,104 @@
 
 ---
 
-## 🎮 Oynanış Videosu
+## 🎮 Gameplay Video
 
-<!-- Buraya oynanış GIF'i veya ekran görüntüsü ekle -->
-> 📌 *Ekran görüntüleri yakında eklenecek.*
-
----
-
-## 🚀 Özellikler
-
-- 🟦 **Blok yerleştirme** — Farklı şekillerdeki blokları ızgaraya sürükle ve bırak
-- 💥 **Satır/sütun patlatma** — Dolu satır veya sütun otomatik temizlenir
-- 🏆 **Skor sistemi** — Her temizlemede puan kazanılır
-- 💾 **En yüksek skor kaydı** — Oyun kapansa bile rekor hafızada kalır
-- 🎯 **Ana menü, oyun ve skor ekranları** — Tam oyun deneyimi
+<!-- Add gameplay GIF or screenshot here -->
+> 📌 *Screenshots coming soon.*
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+## 🚀 Features
 
-| Teknoloji | Açıklama |
+- 🟦 **Block placement** — drag and drop different shaped blocks onto the grid
+- 💥 **Row/column clearing** — completed rows or columns are automatically cleared
+- 🏆 **Scoring system** — earn points with every clear
+- 💾 **High score saving** — your record is saved even after closing the app
+- 🎯 **Full game experience** — main menu, game screen, and score screen
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
 |-----------|----------|
-| C# | Uygulama dili |
-| Windows Forms (WinForms) | Masaüstü arayüz çatısı |
-| .NET Framework | Çalışma ortamı |
-| GDI+ | Oyun grafikleri ve çizim işlemleri |
+| C# | Application language |
+| Windows Forms (WinForms) | Desktop UI framework |
+| .NET Framework | Runtime environment |
+| GDI+ | Game graphics and drawing operations |
 
 ---
 
-## 📂 Proje Yapısı
+## 📂 Project Structure
 
 ```
 BlockBlastArcade/
 ├── WinFormsApp1/
-│   ├── Form1.cs          # Ana menü ekranı
-│   ├── GameForm.cs       # Oyun ekranı — ızgara ve blok mantığı
-│   ├── ScoreForm.cs      # Skor ekranı
-│   ├── Block.cs          # Blok modeli ve şekil tanımları
-│   └── GameEngine.cs     # Oyun motoru — yerleştirme ve patlama mantığı
-└── BlockBlastArcade.sln  # Visual Studio çözüm dosyası
+│   ├── Form1.cs           # Main menu screen
+│   ├── GameForm.cs        # Game screen — grid and block logic
+│   ├── ScoreForm.cs       # Score screen
+│   ├── Block.cs           # Block model and shape definitions
+│   └── GameEngine.cs      # Game engine — placement and clearing logic
+└── BlockBlastArcade.sln   # Visual Studio solution file
 ```
 
 ---
 
-## ⚙️ Kurulum
+## ⚙️ Setup
 
-### Gereksinimler
+### Requirements
 
-- Visual Studio 2019 veya üzeri
+- Visual Studio 2019 or later
 - .NET Framework 4.7.2+
 - Windows 10/11
 
-### Adımlar
+### Steps
 
 ```bash
-# 1. Repoyu klonla
+# 1. Clone the repo
 git clone https://github.com/Mustafaerdm/BlockBlastArcade.git
 
-# 2. BlockBlastArcade.sln dosyasını Visual Studio ile aç
+# 2. Open BlockBlastArcade.sln in Visual Studio
 
-# 3. Çalıştır (F5)
+# 3. Run (F5)
 ```
 
 ---
 
-## 🎯 Nasıl Oynanır?
+## 🎯 How to Play
 
 ```
-1. Ekranın altında 3 blok şekli belirir
-2. Bloğu ızgaradaki bir hücreye yerleştir
-3. Bir satır veya sütun tamamen dolduğunda patlar, puan kazanırsın
-4. Hiçbir blok sığmadığında oyun biter
-5. En yüksek skorun kaydedilir
+1. Three block shapes appear at the bottom of the screen
+2. Place a block onto any cell on the grid
+3. When a row or column is completely filled, it clears and you earn points
+4. The game ends when no block can fit on the grid
+5. Your high score is saved automatically
 ```
 
 ---
 
-## 🧠 Öğrenilen Konular
+## 🧠 What I Learned
 
-Bu projeyi geliştirirken derinlemesine çalıştığım teknik konular:
+Technical concepts I explored deeply while building this project:
 
-- **2D ızgara mantığı** — çok boyutlu dizilerle oyun tahtası yönetimi
-- **GDI+ ile çizim** — `Graphics`, `Rectangle` ve renk işlemleri
-- **Olay güdümlü programlama** — mouse click/drag olaylarıyla blok yerleştirme
-- **Dosya I/O** — en yüksek skoru `StreamWriter`/`StreamReader` ile kaydetme ve okuma
-- **OOP prensipleri** — `Block`, `GameEngine` sınıflarıyla modüler yapı
-
----
-
-## 🗺️ Gelecek Planlar
-
-- [ ] Animasyonlu patlama efekti
-- [ ] Zorluk seviyeleri
-- [ ] Online skor tablosu
-- [ ] Ses efektleri
+- **2D grid logic** — managing the game board with multi-dimensional arrays
+- **Drawing with GDI+** — using `Graphics`, `Rectangle`, and color operations
+- **Event-driven programming** — block placement with mouse click/drag events
+- **File I/O** — saving and reading the high score with `StreamWriter`/`StreamReader`
+- **OOP principles** — modular structure with `Block` and `GameEngine` classes
 
 ---
 
-## 👤 Geliştirici
+## 🗺️ Future Plans
+
+- [ ] Animated clearing effects
+- [ ] Difficulty levels
+- [ ] Online leaderboard
+- [ ] Sound effects
+
+---
+
+## 👤 Developer
 
 **Mehmet Mustafa Erdem**
 
@@ -115,6 +115,6 @@ Bu projeyi geliştirirken derinlemesine çalıştığım teknik konular:
 
 ---
 
-## 📄 Lisans
+## 📄 License
 
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+This project is licensed under the [MIT License](LICENSE).
